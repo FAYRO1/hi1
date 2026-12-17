@@ -12,15 +12,13 @@ from rules import can_create, order_status
 # can_create(people, total_sar)  ->  True or False
 LIMIT_CASES = [
     (3, 150, True),  # example: normal order
-    (2, 100, True),  # TC1
-    (1, 100, False),  # TC2    
+    # add TC1 and TC2 here, one per line
 ]
 
 # order_status(total_sar)  ->  "ready" or "on_hold"
 SPECIAL_CASES = [
     (150, "ready"),  # example: total well above the minimum
-    (99, "on_hold"),  # TC3
-    (100, "ready"),  # TC4
+    # add TC3 and TC4 here, one per line
 ]
 
 
