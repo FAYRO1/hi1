@@ -1,4 +1,4 @@
-"""Rules for a group order from an online store."""
+    """Rules for a group order from an online store."""
 
 MIN_PEOPLE = 2
 MAX_PEOPLE = 6
@@ -26,6 +26,6 @@ def order_status(total_sar: int) -> str:
     "ready"   the total is still at or above the minimum
     "on_hold" the total dropped below the minimum
     """
-    if total_sar < MIN_ORDER_SAR:
+    if total_sar < MIN_PEOPLE:
         return "on_hold"
     return "ready"
